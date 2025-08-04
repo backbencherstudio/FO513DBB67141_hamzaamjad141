@@ -49,3 +49,7 @@ dependencies {
     implementation("com.google.android.gms:play-services-auth:20.4.0") // Google Play Services Auth
     implementation("com.stripe:stripe-android:20.8.0")
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
